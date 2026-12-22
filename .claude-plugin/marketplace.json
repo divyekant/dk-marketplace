@@ -121,12 +121,12 @@
     {
       "name": "memories",
       "description": "Self-hosted semantic memory with graph-aware search (PPR multi-hop traversal), temporal reasoning (version preservation, date-range filters), multi-backend routing, 6-signal hybrid search, auto-feature metrics, operator workbench, lifecycle policies, and full audit trail",
-      "version": "7.0.1",
+      "version": "7.1.0",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/divyekant/memories.git",
         "path": "mcp-server/assets/claude-code",
-        "sha": "ef1786e467ad7629170754463924fad026f6f3f6"
+        "sha": "47c159ffd36fe9c91d7934c2293ff53f6ac324b7"
       },
       "category": "development",
       "strict": false
